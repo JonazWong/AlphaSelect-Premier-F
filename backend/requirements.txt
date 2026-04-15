@@ -9,7 +9,7 @@ pydantic==2.9.2
 pydantic-settings==2.6.1
 httpx==0.26.0
 python-socketio==5.14.0
-python-multipart==0.0.22
+python-multipart==0.0.26
 
 # AI/ML
 # tensorflow-cpu==2.18.0  # Temporarily disabled for faster deployment
